@@ -73,6 +73,12 @@ namespace WebApplication53
             {
                 lblEnglish.Text = "Selected language is English";
             }
+            Response.Write("welcome to sandeep");
+
+
+
+
+                
         }
 
         protected void txtusername_TextChanged(object sender, EventArgs e)
