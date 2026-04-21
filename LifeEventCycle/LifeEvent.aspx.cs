@@ -73,7 +73,7 @@ namespace WebApplication53
             {
                 lblEnglish.Text = "Selected language is English";
             }
-            Response.Write("welcome to sandeep");
+            
 
 
 
